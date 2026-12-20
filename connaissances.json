@@ -269,6 +269,17 @@
       "video": "videos/histoire-hotel-dieu.mp4"
     },
     {
+  "mots_cles": [
+    "fauconnerie",
+    "rapaces",
+    "spectacle de faucons",
+    "oiseaux de proie",
+    "oisellerie du château"
+  ],
+  "reponse": "La fauconnerie, c'est l'art de faire évoluer des oiseaux de proie...",
+  "video": "videos/fauconnerie.mp4"
+}
+    {
       "id": "marne",
       "question": "Quelle rivière traverse Château-Thierry ?",
       "categorie": "geographie",
