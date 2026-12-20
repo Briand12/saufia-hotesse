@@ -217,6 +217,17 @@
       "video": "videos/chateau-medieval.mp4"
     },
     {
+        "mots_cles": [
+        "fauconnerie",
+        "rapaces",
+        "spectacle de faucons",
+        "oiseaux de proie",
+        "oisellerie du château"
+  ],
+  "reponse": "La fauconnerie, c'est l'art de faire évoluer des oiseaux de proie...",
+  "video": "videos/fauconnerie.mp4"
+  }
+  {
       "id": "moyen_age",
       "question": "Pourquoi le château est-il important ?",
       "categorie": "histoire",
@@ -268,17 +279,6 @@
       ],
       "video": "videos/histoire-hotel-dieu.mp4"
     },
-    {
-  "mots_cles": [
-    "fauconnerie",
-    "rapaces",
-    "spectacle de faucons",
-    "oiseaux de proie",
-    "oisellerie du château"
-  ],
-  "reponse": "La fauconnerie, c'est l'art de faire évoluer des oiseaux de proie...",
-  "video": "videos/fauconnerie.mp4"
-}
     {
       "id": "marne",
       "question": "Quelle rivière traverse Château-Thierry ?",
@@ -620,32 +620,7 @@
     "presente moi alissia et joao",
     "présente-moi alissia et joao",
     "parle moi d'alissia et joao",
-    "qui sont alissia et joao",
-    "joao et alissia",
-    "joao et alicia",
-    "joao alissia",
-    "joao alicia",
-    "alicia joao",
-    "alicia et jo",
-    "alissia et jo",
-    "alicia et joa",
-    "alissia et joa",
-    "alicia et jouao",
-    "alissia et jouao",
-    "alicia et juan",
-    "alissia et juan",
-    "alicia et jean",
-    "je te presente joao et alissia",
-    "je te présente joao et alissia",
-    "je te presente joao et alicia",
-    "je te présente joao et alicia",
-    "je te presente alicia et joao",
-    "je te présente alicia et joao",
-    "presente moi joao et alissia",
-    "présente-moi joao et alicia",
-    "qui sont joao et alissia",
-    "qui sont alicia et joao",
-    "qui sont joao et alicia"
+    "qui sont alissia et joao"
   ],
   "video": "videos/alissia.mp4"
     },
@@ -661,6 +636,7 @@
     "présente-moi amori",
     "parle moi d'amori",
     "parle-moi d'amori",
+
     "qui est amori",
     "présente amori",
     "presente amori",
